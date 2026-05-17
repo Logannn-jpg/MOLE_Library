@@ -1,0 +1,14 @@
+Hello! :3
+
+Short and simple.
+
+1. you need to find the script path on your computer.
+type in: internalVar -userScriptDir; in the **MEL** Script Editor
+
+2. Once you located the maya script path dump the "MOLE_Core.py" file into it.
+
+3. drop the "MOLE_ShelfInstall.py" file into the **Python** Script Editor and run it.
+
+And you should be done after that. For updates just download the new "MOLE_Core.py" and drop it in the scripts folder again.
+
+Good luck!
